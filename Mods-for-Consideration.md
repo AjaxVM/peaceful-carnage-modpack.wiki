@@ -78,7 +78,7 @@
 * Tinkers' Defense
 * * Not compatible with latest Tinkers Construct
 
-** Mods we really want but need to check back when they work better/are updated**
+**Mods we really want but need to check back when they work better/are updated**
 * Gravestone mod - Extended
 * * Adds worldgen with crypts/graveyards/etc
 * * Current version on TwitchLauncher breaks server (fix is released but not updated yet)
