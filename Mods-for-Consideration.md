@@ -67,3 +67,19 @@
 * * Not really needed, and kind of heavy/inconsistent with other interfaces in modpack
 * Immersive HempCraft
 * * More hemp crafting... d'oh
+* Witchery
+* * Not updated since 1.7.x
+* Blood Magic
+* * Not updated for a while
+* Ars Magica
+* * Not updated for a while
+* Galacticraft
+* * Not updated since 1.11.x
+* Tinkers' Defense
+* * Not compatible with latest Tinkers Construct
+
+** Mods we really want but need to check back when they work better/are updated**
+* Gravestone mod - Extended
+* * Adds worldgen with crypts/graveyards/etc
+* * Current version on TwitchLauncher breaks server (fix is released but not updated yet)
+* * Check Back
