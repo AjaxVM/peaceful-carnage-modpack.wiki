@@ -46,12 +46,8 @@ This is ported from the google doc "AjaxVM Modpack" by ButterFive.
 **Maybe**
 * Inventory Pets (possibly op, need to explore configurability)
 * Infernal Mobs
-* Mo’ Creatures (might work weird with lycanites and animania)
-* Gendustry (Addon for forestry adding tech/mutation - might need thermal expansion or ic2)
-* Thermal Expansion (seems to be mostly power generation, the other thermal mods add the automation I think…?)
 * The Beneath (scary darkness - needs other mods and something to make the recipe to get there)
 * Earthworks (more earthen building materials, only 1.12)
-* Modular Forcefield System (Thermal Expansion addon for base protection, might help peaceful players?)
 * PlusTiC (iffy with added laser gun and such but might help smoothe things over)
 * Rustic (medieval addons - might overlap other things though in places…)
 * Vampirism (They are EVERYWHERE - needs a ton of config to not be janky)
@@ -59,7 +55,6 @@ This is ported from the google doc "AjaxVM Modpack" by ButterFive.
 * Minecraft Comes Alive (interact with better villagers - maybe marry - only 1.12)
 * Mob Mash (more mobs, unique mobs, might cause some weird interactions/be too hard)
 * Bonsai Trees (tehe)
-* Natural Nether Portals + Pam’s Portal Poof??? (need something else to fix deactivated portals)
 * NetherPortalFix (remember how you got there)
 * Troll Ores Reborn (looks too strong...)
 * Wings Horns & Hooves…
@@ -99,6 +94,11 @@ This is ported from the google doc "AjaxVM Modpack" by ButterFive.
 * FTB Utilities (for chunk claiming) - caused lag
 * Gravestone not compatible with other gravestone
 * [ANGRY PIXEL] The Betweenlands Mod (Looks AMAZING!) [Takes a lot of memory, puts us over where I want to be right now]
+* Mo’ Creatures (might work weird with lycanites and animania)
+* Gendustry (Addon for forestry adding tech/mutation - might need thermal expansion or ic2)
+* Thermal Expansion (seems to be mostly power generation, the other thermal mods add the automation I think…?)
+* Modular Forcefield System (Thermal Expansion addon for base protection, might help peaceful players?)
+* Natural Nether Portals + Pam’s Portal Poof??? (need something else to fix deactivated portals)
 
 **Feedback**
 * Cool    beans
