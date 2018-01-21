@@ -77,6 +77,8 @@
 * * Not updated since 1.11.x
 * Tinkers' Defense
 * * Not compatible with latest Tinkers Construct
+* Left To Die
+* * Looks fun but maybe too hard?
 
 **Mods we really want but need to check back when they work better/are updated**
 * Gravestone mod - Extended
