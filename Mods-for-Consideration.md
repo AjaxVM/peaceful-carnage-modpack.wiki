@@ -1,5 +1,7 @@
 **These are mods we are considering implementing in a future version**
 
+* Cavern II
+* * Kind of world gen I am interested in once bugs are fixed
 * Inventory Pets
 * * Possibly OP
 * * Not sure if it adds anything needed
