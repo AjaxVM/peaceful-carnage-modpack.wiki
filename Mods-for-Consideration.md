@@ -1,5 +1,6 @@
 **These are mods we are considering implementing in a future version**
 
+* Custom Main Menu
 * Cavern II
 * * Kind of world gen I am interested in once bugs are fixed
 * Inventory Pets
