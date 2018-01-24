@@ -14,3 +14,4 @@ Thoughts for v0.6:
 * * Possibly allow crafting clay somehow?
 * * Maybe use the crushing tub to generate it by squishing some things together (if possible?)
 * Maybe change server world name each restart so mapwriter does reset?
+* Have not been using BoP gen... sigh
