@@ -16,3 +16,4 @@ Thoughts for v0.6:
 * Maybe change server world name each restart so mapwriter does reset?
 * Have not been using BoP gen... sigh
 * Defiled Lands looks maybe interesting - but weird on top of AbyssalCraft?
+* Can we get InGame Info XML to display "you have a lot of levels" message, and possibly point toward using level up!???
