@@ -18,3 +18,4 @@ Thoughts for v0.6:
 * Defiled Lands looks maybe interesting - but weird on top of AbyssalCraft?
 * Can we get InGame Info XML to display "you have a lot of levels" message, and possibly point toward using level up!???
 * Can we rename vanilla tools > wood to something like "%tool% prototype" - with a description about how they are used for crafting not mining/cutting/digging/slashing?
+* Add "Gotta Go Fast" if rubberbanding becomes too extreme
