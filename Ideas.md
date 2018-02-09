@@ -19,3 +19,7 @@ Thoughts for v0.6:
 * Can we get InGame Info XML to display "you have a lot of levels" message, and possibly point toward using level up!???
 * Can we rename vanilla tools > wood to something like "%tool% prototype" - with a description about how they are used for crafting not mining/cutting/digging/slashing?
 * Add "Gotta Go Fast" if rubberbanding becomes too extreme
+
+
+# What would be some alternatives to tinkers - or ways of making it fit more with other mods?
+Possibly using alternatives - such as Adventurer's Toolbox, Silent's Gems, etc.?
